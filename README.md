@@ -14,7 +14,7 @@
 * 🌐 Portfolio: [nazrulislam.dev](https://nazrulislam.dev/)
 * 🧰 Weapons of choice: `React JS` · `JavaScript` · `TypeScript` · `Next JS` — and always leveling up
 * 🎮 When I'm not coding: gaming boss fights or losing myself in a good book
-* 📫 Let's talk: [nazrul@nazrulislam.dev](mailto:nazrul@nazrulislam.dev) · [nazrul@stacknothing.com](mailto:nazrul@stacknothing.com)
+* 📫 Let's talk: [nazrul@stacknothing.com](mailto:nazrul@stacknothing.com)
 * 🥹 Fluent in two things: clean code & ಬೆಂಗಳೂರು love — hmu for either
 * 🎯 Full Stack Journey: `▰▰▰▰▰▰▱▱▱▱ 60%` — still shipping, still learning
 
